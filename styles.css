@@ -1,0 +1,99 @@
+.body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin-top: 50px;
+}
+
+#MyWordle {
+    font-size: 36px;
+    color: #000000;
+    margin-bottom: 20px;
+    text-align: center;
+    margin-top: 10px;
+    margin: 50px auto;
+    justify-content: center;
+    padding: auto;
+}
+
+.board {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+}
+
+.cell {
+    width: 50px;
+    height: 50px;
+    background-color: #e0e0e0;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    font-size: 24px;
+    cursor: pointer;
+    margin: 5px;
+    border: 2px solid #000000;
+    border-radius: 5px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.cell:hover {
+    background-color: #e0e0e0;
+}
+
+.row {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+
+.keyboard {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.key-row {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 5px;
+}
+
+.key {
+    width: 40px;
+    height: 40px;
+    margin: 5px;
+    background-color: #d3d3d3;
+    border: 2px solid #000000;
+    border-radius: 5px;
+}
+
+.key:hover,
+#enter-key:hover,
+#backspace-key:hover {
+    background-color: #d3d3d3;
+}
+
+#enter-key {
+    width: 80px;
+    height: 40px;
+    margin: 5px;
+    background-color: #d3d3d3;
+    border: 2px solid #000000;
+    border-radius: 5px;
+}
+
+#backspace-key {
+    width: 80px;
+    height: 40px;
+    margin: 5px;
+    background-color: #d3d3d3;
+    border: 2px solid #000000;
+    border-radius: 5px;
+}
